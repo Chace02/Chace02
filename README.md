@@ -8,7 +8,7 @@ I build practical AI workflows that turn messy, repetitive work into clear, revi
 
 ## What I'm building
 
-- **Meeting-to-action-items tool** – takes a meeting transcript, extracts action items, and drafts a follow-up email. Runs locally with Ollama, or with the Claude API. *(in progress)*
+- **[Meeting-to-action-items tool](https://github.com/Chace02/meeting-action-items)** – takes a meeting transcript, extracts action items, and drafts a follow-up email. Runs locally with Ollama, or with the Claude API.
 - **Board package assembler** – a Python script that merges agenda, minutes and financial PDFs into one package in a fixed order. *(planned)*
 - **Process write-ups** – documentation on automating a recurring monthly process with AI. *(planned)*
 
